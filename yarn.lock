@@ -3428,7 +3428,7 @@ __metadata:
     jose: ^4.13.1
     lru-cache: ^9.0.3
     next-auth: ^4.22.1
-    nodemailer: ^6.7.8
+    nodemailer: ^8.0.4
     otplib: ^12.0.1
   languageName: unknown
   linkType: soft
@@ -4393,7 +4393,7 @@ __metadata:
     next-themes: ^0.2.0
     node-html-parser: ^6.1.10
     node-mocks-http: ^1.11.0
-    nodemailer: ^6.7.8
+    nodemailer: ^8.0.4
     nuqs: ^2.7.2
     openid-client: 6.5.0
     otplib: ^12.0.1
@@ -36640,10 +36640,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"nodemailer@npm:^6.7.8":
-  version: 6.7.8
-  resolution: "nodemailer@npm:6.7.8"
-  checksum: 92d4a1d48813825989c7f5fc7cbcf5ba8d1a8acf8e10e420b4aa7670ade7abd0c543cc6cf8adf14e44c62552e26efb37b2a15a9af90a515fa90b40ffc71c433e
+"nodemailer@npm:^8.0.4":
+  version: 8.0.4
+  resolution: "nodemailer@npm:8.0.4"
+  checksum: 5c038b8ac8154d12cc5de01a70489de6a05a80ef5576b1ced3ec17670dcf04f9d2cc81dd44c4e23e1d81c20c4b0a6b97cf45f32f52593e5125eb522e2bbdea21
   languageName: node
   linkType: hard
 
